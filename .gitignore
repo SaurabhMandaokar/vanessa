@@ -1,0 +1,20 @@
+# Env and secrets
+env/.env*
+!env/.env.example
+
+# Local config files
+config/*.yaml
+!config/config.example.yaml
+
+# n8n data volume
+logs/
+.pids/
+
+# Node artifacts
+slack-gateway/node_modules/
+slack-gateway/.npm/
+slack-gateway/.pnpm-store/
+slack-gateway/package-lock.json
+
+# MacOS metadata
+.DS_Store

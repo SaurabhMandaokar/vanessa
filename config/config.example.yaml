@@ -1,0 +1,24 @@
+core:
+  env: dev
+  timezone: America/Los_Angeles
+
+slack:
+  workspace: seriandsoru
+  channels:
+    - id: C0123456
+      name: qna-dev
+      automation: qna
+
+automations:
+  qna:
+    mention_required: true
+    response_style: concise
+    tools_enabled: []
+
+tools:
+  mounts:
+    - name: seriandsoru
+      path: /mnt/seriandsoru
+      access: read
+      include_globs: ["**/*.md", "**/*.txt"]
+      exclude_globs: ["**/.git/**", "**/node_modules/**"]
