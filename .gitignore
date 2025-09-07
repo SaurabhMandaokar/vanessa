@@ -1,9 +1,9 @@
 # Env and secrets (ignore all except example)
-env/*
+env/**
 !env/.env.example
 
 # Local config files (ignore all except example)
-config/*
+config/**
 !config/config.example.yaml
 
 # n8n data volume
