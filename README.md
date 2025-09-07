@@ -170,7 +170,7 @@ tools:
 Track:
   - `slack-gateway/`, `workflows/` (exported n8n JSON), `config/config.example.yaml`, `env/.env.example`, `README.md`
 Ignore (see `.gitignore`):
-  - `env/.env.*`, `config/*.yaml` (except examples)
+  - Entire `env/` and `config/` folders, except the example templates (`env/.env.example`, `config/config.example.yaml`)
 Provide templates:
   - `env/.env.example` and `config/config.example.yaml` as canonical references
 Workflow exports:
